@@ -1,0 +1,19 @@
+.things_mainDiv {
+    border: 1px solid #c7c7c7;
+    padding-left: 0px;
+    padding-right: 0px;
+    float: none;
+}
+
+.things_mainDiv img {
+    width: 100%;
+}
+
+.things_mainDiv hr {
+    width: 230px;
+}
+
+.things_mainDiv h5,
+.things_mainDiv p {
+    margin-left: 20px;
+}
